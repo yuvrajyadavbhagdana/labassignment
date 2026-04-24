@@ -9,7 +9,7 @@ function AddStudentForm({ addStudent }) {
     if (!name || !score) return;
 
     addStudent(name, score);
-    setName("");
+    setName(""); 
     setScore("");
   };
 
